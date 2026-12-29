@@ -38,7 +38,7 @@ Total: **24,825** lines of code across **186** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 13,046 · **Forks**: 332 · **Open issues**: 975 · **Contributors**: 54
+- **Stars**: 13,048 · **Forks**: 332 · **Open issues**: 975 · **Contributors**: 54
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **24,825** lines of code across **186** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-29 | 0 | 0 | 2 | 0 | 2 | 0 |
-| 90d | 2026-09-29 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last180d | 2026-07-01 | 0 | 0 | 2 | 1 | 5 | 0 |
-| 360d | 2026-01-02 | 0 | 0 | 6 | 2 | 15 | 0 |
-| last720d | 2025-01-07 | 0 | 9 | 20 | 14 | 49 | 22 |
+| 30d | 2026-11-29 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-30 | 0 | 0 | 2 | 0 | 2 | 0 |
+| 90d | 2026-09-30 | 0 | 0 | 2 | 0 | 2 | 0 |
+| last180d | 2026-07-02 | 0 | 0 | 2 | 1 | 5 | 0 |
+| 360d | 2026-01-03 | 0 | 0 | 6 | 2 | 15 | 0 |
+| last720d | 2025-01-08 | 0 | 5 | 20 | 14 | 49 | 22 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for volta lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:12:50Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:43:08Z._
